@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal Hemp Change: Dec 11, 2026 Countdown (embed) | J&amp;H Cannabis News</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://jhcannabisnews.com/tools.html">
+<style>
+:root{--bg:#101014;--panel:#22222a;--text:#f2f2f5;--mute:#a4a9ae;--red:#e23636;--line:#33333c;--link:#c79bf5}
+@media (prefers-color-scheme:light){:root{--bg:#ffffff;--panel:#f3f3f6;--text:#16161a;--mute:#5d6168;--red:#c42a2a;--line:#dcdce2;--link:#6a35b0}}
+:root[data-theme=dark]{--bg:#101014;--panel:#22222a;--text:#f2f2f5;--mute:#a4a9ae;--red:#e23636;--line:#33333c;--link:#c79bf5}
+:root[data-theme=light]{--bg:#ffffff;--panel:#f3f3f6;--text:#16161a;--mute:#5d6168;--red:#c42a2a;--line:#dcdce2;--link:#6a35b0}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);font:14px/1.45 'Segoe UI',system-ui,-apple-system,Arial,sans-serif;display:flex;flex-direction:column;border-top:4px solid var(--red)}
+main{flex:1;padding:14px 14px 8px;text-align:center}
+h1{font-size:1.1rem;font-weight:800}
+#clock{font-size:clamp(1.5rem,7vw,2.2rem);font-weight:900;color:var(--red);margin:10px 0;font-variant-numeric:tabular-nums}
+#clock.now{font-size:1.4rem}
+.what{background:var(--panel);border-left:4px solid var(--red);border-radius:8px;padding:10px 12px;text-align:left;font-size:.9rem}
+.more{margin-top:10px;font-size:.85rem}
+.more a,footer a{color:var(--link);font-weight:700}
+footer{padding:9px 12px 10px;border-top:1px solid var(--line);font-size:.78rem;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <h1>Federal hemp change: Dec 11, 2026</h1>
+  <div id="clock" aria-live="polite">...</div>
+  <div class="what">On Dec 11, finished hemp-derived cannabinoid products over 0.4 mg total THC (and similar cannabinoids) per container stop counting as hemp under federal law.</div>
+  <div class="more"><a id="more" href="https://jhcannabisnews.com/federal-hemp-ban-explained.html" target="_blank" rel="noopener">What it means: read our explainer</a></div>
+</main>
+<footer>Powered by <a href="https://jhcannabisnews.com/" target="_blank" rel="noopener">J&amp;H Cannabis News, jhcannabisnews.com</a></footer>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search).get('theme');
+  if (q === 'light' || q === 'dark') document.documentElement.dataset.theme = q;
+  var T = Date.parse('2026-12-11T00:00:00-05:00'); // same date and zone as the site's countdown.js
+  var clock = document.getElementById('clock'), h1 = document.querySelector('h1');
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var ms = T - Date.now();
+    if (ms <= 0) {
+      clock.className = 'now'; clock.textContent = 'Now in effect since Dec 11, 2026';
+      h1.textContent = 'Federal hemp change';
+      return;
+    }
+    var s = Math.floor(ms/1000), d = Math.floor(s/86400), h = Math.floor(s%86400/3600), m = Math.floor(s%3600/60);
+    clock.textContent = d+'d '+pad(h)+'h '+pad(m)+'m '+pad(s%60)+'s';
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>

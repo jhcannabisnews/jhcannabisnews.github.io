@@ -36,6 +36,7 @@ Do NOT run `tools/sync_meta.py` to do this: its description table is out of date
 
 - Open `episodes.html`, `index.html` and the new article in a browser. The Home "Latest episode" and the blog card appear only after their release time (`release.js` gates them).
 - Check for duplicate video IDs and balanced `<div>` tags; `py -3 tools/simulate_release.py` can preview release gating.
-- Stage explicit paths: `git add -- index.html episodes.html blog.html sitemap.xml <slug>.html`
+- Rebuild the RSS feed AFTER release time (it only lists released articles): `py -3 tools/build_feed.py`, then stage `feed.xml` too.
+- Stage explicit paths: `git add -- index.html episodes.html blog.html sitemap.xml feed.xml <slug>.html`
 - Commit, then `git pull --rebase origin main` and `git push origin main`.
 - Leave `thumbs/_tmp_ep13.json`, `tools/__pycache__` and `tools/pinterest_log.md` alone.

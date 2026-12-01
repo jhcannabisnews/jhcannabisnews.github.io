@@ -7,9 +7,10 @@ import os
 import re
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAIN = [("index.html", "Home"), ("checker.html", "Is It Legal?"), ("bills.html", "TX Bills"), ("episodes.html", "Episodes"), ("shorts.html", "Shorts"),
+MAIN = [("index.html", "Home"), ("checker.html", "Is It Legal?"), ("bills.html", "TX Bills"), ("episodes.html", "Episodes"), ("blog.html", "Blog"), ("shorts.html", "Shorts"),
         ("states.html", "States"), ("headlines.html", "Headlines"), ("merch.html", "🛍️ Merch")]
 MORE = [("election.html", "🗳️ Election 2026"), ("explainers.html", "Explainers"), ("watchlist.html", "Watch List"),
+        ("hemp-thc-limit-calculator.html", "🧮 THC Limit Calculator"), ("key-dates.html", "📅 Key Dates"), ("glossary.html", "📖 Glossary"), ("tools.html", "Free Tools &amp; Graphics"),
         ("ask.html", "Ask James &amp; Hope"), ("about.html", "About")]
 NAV_RE = re.compile(r"<nav>.*?</nav>", re.S)
 

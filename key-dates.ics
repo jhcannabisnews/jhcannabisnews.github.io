@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//J&H Cannabis News//Key Dates//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Texas & Federal Cannabis Law Key Dates
+X-WR-CALDESC:Key dates from J&H Cannabis News: https://jhcannabisnews.com/k
+ ey-dates.html
+BEGIN:VEVENT
+UID:hemp-definition-2026-12-11@jhcannabisnews.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Federal hemp definition change takes effect\; federal funding deadl
+ ine
+DESCRIPTION:The new federal hemp definition takes effect: hemp is measured 
+ by total THC (THCA counts)\, and a finished hemp-derived cannabinoid produ
+ ct with more than 0.4 mg of total THC and similar cannabinoids per contain
+ er stops counting as hemp under federal law\, unless Congress changes it. 
+ Federal government funding also runs out unless Congress extends it.\n\nMo
+ re: https://jhcannabisnews.com/federal-hemp-ban-explained.html\nAll key da
+ tes: https://jhcannabisnews.com/key-dates.html\nNews\, not legal advice.
+URL:https://jhcannabisnews.com/federal-hemp-ban-explained.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:texas-legislature-2027-01-12@jhcannabisnews.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Texas Legislature convenes
+DESCRIPTION:The Texas Legislature convenes for its 2027 regular session. Th
+ is is when Texas lawmakers can take up cannabis and hemp bills\, so it is 
+ the moment to contact your House member and senator.\n\nMore: https://jhca
+ nnabisnews.com/how-to-contact-texas-lawmakers-cannabis.html\nAll key dates
+ : https://jhcannabisnews.com/key-dates.html\nNews\, not legal advice.
+URL:https://jhcannabisnews.com/how-to-contact-texas-lawmakers-cannabis.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hinojosa-takes-office-2027-01-19@jhcannabisnews.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Gina Hinojosa takes office as Texas Governor
+DESCRIPTION:Gina Hinojosa\, a Democrat\, takes office as Governor of Texas 
+ (noon\, per Fox 4). She has said she intends to rescind Governor Abbott's 
+ under-21 hemp order. A governor can sign or veto a bill\, not pass one.\n\
+ nMore: https://jhcannabisnews.com/gina-hinojosa-cannabis-vote-texas.html\n
+ All key dates: https://jhcannabisnews.com/key-dates.html\nNews\, not legal
+  advice.
+URL:https://jhcannabisnews.com/gina-hinojosa-cannabis-vote-texas.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
