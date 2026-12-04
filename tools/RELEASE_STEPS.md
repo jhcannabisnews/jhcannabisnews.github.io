@@ -34,6 +34,7 @@ Do NOT run `tools/sync_meta.py` to do this: its description table is out of date
 
 ## 3. Check, commit, push
 
+- Open `episodes.html`, `index.html`, `blog.html` and the new article in a browser, and confirm the new card SHOWS on the live blog page (every page with data-show-after must load `release.js`; blog.html was missing it until 2026-12-04, which hid every card since Oct 16).
 - Open `episodes.html`, `index.html` and the new article in a browser. The Home "Latest episode" and the blog card appear only after their release time (`release.js` gates them).
 - Check for duplicate video IDs and balanced `<div>` tags; `py -3 tools/simulate_release.py` can preview release gating.
 - Rebuild the RSS feed AFTER release time (it only lists released articles): `py -3 tools/build_feed.py`, then stage `feed.xml` too.
