@@ -6,8 +6,8 @@ import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1795, 1193
-OUT = r"C:\Users\THEVI\OneDrive\Desktop\J&H Cannabis News\Printify\Store uploads"
-LOGO = r"C:\Users\THEVI\OneDrive\Desktop\J&H Cannabis News\Brand\J&H Cannabis News - Round Logo.png"
+OUT = r"C:\Users\THEVI\Desktop\J&H Cannabis News\Printify\Store uploads"
+LOGO = r"C:\Users\THEVI\Desktop\J&H Cannabis News\Brand\J&H Cannabis News - Round Logo.png"
 F = r"C:\Windows\Fonts"
 VIBES = r"C:\Users\THEVI\Videos\CannaNews\fonts\GreatVibes-Regular.ttf"
 BLACK, GREY, RED = (14, 14, 18), (70, 70, 78), (220, 30, 45)
