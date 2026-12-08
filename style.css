@@ -188,3 +188,9 @@ article .reviewed { color:var(--grey); font-size:.85rem; margin-top:30px; }
 [hidden] { display:none !important; }
 
 button.btn { border:0; cursor:pointer; font-family:inherit; }
+
+/* Sponsor banner (Surfshark affiliate) */
+.sponsor-banner { margin:28px 0; text-align:center; }
+.sponsor-banner img { width:100%; max-width:970px; height:auto; border-radius:12px; display:block; margin:0 auto; }
+.sponsor-label { color:var(--purple); font-weight:700; font-size:.9rem; margin-bottom:8px; text-align:left; }
+.sponsor-note { font-size:.8rem; opacity:.75; margin-top:6px; }
