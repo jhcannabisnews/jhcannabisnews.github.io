@@ -8,6 +8,7 @@ STATES = ["tx", "fl", "ga", "nc", "tn", "oh", "ca", "il", "mo", "ny", "pa", "mi"
 
 src = open(os.path.join(SITE, "data", "legal.js"), encoding="utf-8").read()
 CHECKED = re.search(r'const LEGAL_CHECKED = "([^"]+)"', src).group(1)
+UPDATED = "December 11, 2026"  # page edit date (federal text); CHECKED = when state laws were last researched
 LEGAL = {k: dict(n=n, rec=r, med=m, hemp=h, note=note.replace("\\'", "'"))
          for k, n, r, m, h, note in re.findall(
              r'\b(\w\w):\{n:"([^"]+)",rec:"(\w+)",med:"(\w+)",hemp:"(\w+)",note:"((?:[^"\\]|\\.)*)"\}', src)}
@@ -19,10 +20,10 @@ REC = {"yes": "Recreational marijuana is legal for adults 21+, sold in licensed 
 MED = {"full": "There is a medical marijuana program for qualifying patients.",
        "limited": "Medical use is limited to low-THC or CBD products for specific conditions.",
        "none": "There is no medical marijuana program."}
-FED = ("The federal hemp changes apply in every state: on Nov 12, 2026, cannabinoids the plant can't make naturally "
-       "(like THC-O) lose federal hemp status, and on Dec 11, 2026, a finished hemp product with more than 0.4 mg of "
-       "total THC per container (THCA counts) is no longer hemp under federal law, unless Congress changes it. "
-       "Analysts disagree on whether delta-8 made from CBD is affected Nov 12 or Dec 11, so don't count on the later date.")
+FED = ("The federal hemp changes apply in every state. Since Nov 12, 2026, cannabinoids the plant can't make naturally "
+       "(like THC-O) no longer count as federal hemp. Since Dec 11, 2026, a finished hemp product with more than 0.4 mg of "
+       "total THC per container (THCA counts) is no longer hemp under federal law; Congress did not delay it before it took effect. "
+       "Analysts disagreed on whether delta-8 made from CBD was hit on Nov 12 or Dec 11; either way, both dates have now passed.")
 
 
 def slug(name):
@@ -38,16 +39,16 @@ def page(k):
                    "and in some cases THCA flower. Don't assume a store-bought hemp product is legal here.")
     else:
         short = (f"For now, we couldn't confirm a statewide delta-8 ban in {n}, but the federal hemp ban "
-                 "reaches every state on Nov 12 and Dec 11, 2026.")
+                 "has applied in every state since Dec 11, 2026.")
         verdict = ("⚠️", "No statewide ban confirmed, for now", f"We couldn't confirm a statewide ban in {n}, but rules vary "
-                   "and change often, and the federal changes on Nov 12 and Dec 11 apply here too. Check before you buy.")
+                   "and change often, and the federal changes that took effect Nov 12 and Dec 11 apply here too. Check before you buy.")
     title = f"Is Delta-8 Legal in {n}? 2026 Hemp THC & Marijuana Law — J&H Cannabis News"
-    desc = f"Is delta-8 legal in {n}? {short} Plus {n}'s marijuana laws, THCA flower and the federal hemp ban dates. Updated {CHECKED}."
+    desc = f"Is delta-8 legal in {n}? {short} Plus {n}'s marijuana laws, THCA flower and the federal hemp ban dates. Updated {UPDATED}."
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": f"Is delta-8 legal in {n}?",
          "acceptedAnswer": {"@type": "Answer", "text": f"{verdict[2]} {FED}"}},
         {"@type": "Question", "name": f"Is THCA flower legal in {n} after December 11, 2026?",
-         "acceptedAnswer": {"@type": "Answer", "text": "From Dec 11, 2026 the federal hemp test counts total THC, including THCA, "
+         "acceptedAnswer": {"@type": "Answer", "text": "Since Dec 11, 2026 the federal hemp test counts total THC, including THCA, "
                             "so most THCA flower is treated as marijuana under federal law in every state. " + REC[s["rec"]]}},
         {"@type": "Question", "name": f"Is marijuana legal in {n}?",
          "acceptedAnswer": {"@type": "Answer", "text": f"{REC[s['rec']]} {MED[s['med']]}"}}]}
@@ -65,7 +66,7 @@ def page(k):
 <nav></nav>
 <div class="wrap">
 <article>
-  <span class="ep-num" style="color:var(--red);font-weight:900;letter-spacing:.06em">STATE LAW · UPDATED {e(CHECKED.upper())}</span>
+  <span class="ep-num" style="color:var(--red);font-weight:900;letter-spacing:.06em">STATE LAW · UPDATED {e(UPDATED.upper())}</span>
   <h1>Is delta-8 legal in {e(n)}?</h1>
   <p class="dek">{e(short)}</p>
 
@@ -83,7 +84,7 @@ def page(k):
 
   <div class="box center" style="margin-top:18px">
     <p style="margin:0 0 10px"><strong>These rules change every week.</strong> We cover every change in a new video every day,
-    so you hear it before Dec 11, not after.</p>
+    so you hear what changes next the day it happens.</p>
     <a class="btn" href="https://www.youtube.com/@jhcannabisnews?sub_confirmation=1">▶ Subscribe free</a>
     <a class="btn ghost" href="https://www.youtube.com/@jhcannabisnews/videos">Watch the latest episode</a>
     <a class="btn ghost" href="checker.html#{k}">🗺️ Check another state</a>

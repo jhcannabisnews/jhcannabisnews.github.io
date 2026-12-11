@@ -6,6 +6,7 @@ const JH_DATES = [
   { when: "2026-11-09T08:00:00-06:00", kind: "event", what: "Texas bill filing opens for 2027 · Congress returns for the lame duck" },
   { when: "2026-11-12T00:00:00-05:00", kind: "law",   what: "Federal — cannabinoids the plant can't make (like THC-O) lose hemp status" },
   { when: "2026-12-11T00:00:00-05:00", kind: "law",   what: "Federal — 0.4 mg total-THC cap on hemp products" },
+  { when: "2026-12-15T00:00:00-06:00", kind: "event", what: "Illinois — next federal court hearing on the state hemp law challenge" },
   { when: "2027-01-03T12:00:00-05:00", kind: "event", what: "Federal — new Congress sworn in" },
   { when: "2027-01-12T12:00:00-06:00", kind: "event", what: "Texas — 2027 legislative session begins (Perry says he'll bring a new THC ban bill)" },
 ];
