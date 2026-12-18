@@ -1,8 +1,8 @@
 {
  "session": "90R",
- "updated": "2026-12-18T02:17:44+00:00",
+ "updated": "2026-12-18T16:46:53+00:00",
  "source": "Texas Legislative Council (ftp.legis.state.tx.us)",
- "count": 9,
+ "count": 10,
  "bills": [
   {
    "id": "HB 330",
@@ -221,6 +221,41 @@
    "stage": "Filed",
    "filed": "11/18/2026",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1224"
+  },
+  {
+   "id": "HB 1542",
+   "caption": "Relating to the licensing and regulation of dispensing organizations.",
+   "subjects": [
+    "Health--Other Diseases & Medical Conditions (I0383)",
+    "Intergovernmental Relations (I0447)",
+    "Labor--General (I0500)",
+    "Military & Veterans (I0535)",
+    "Occupational Regulation--Health Occupations (I0540)",
+    "Protection of Personal Information (I0003)",
+    "State Finances--Management & Control (I0748)",
+    "CRIMINAL RECORDS (S0008)",
+    "IDENTIFICATION CARDS (S0074)",
+    "MARIHUANA (S3105)",
+    "MEDICINE & PRESCRIPTION DRUGS (S7338)",
+    "PARENTAL RIGHTS (S0095)",
+    "PHYSICIANS (S1282)",
+    "ALCOHOLIC BEVERAGE COMMISSION, TEXAS (V0472)",
+    "PUBLIC SAFETY, DEPARTMENT OF (V0251)",
+    "VETERANS COMMISSION, TEXAS (V0016)"
+   ],
+   "authors": "Moody",
+   "last_action": "12/18/2026 H Filed",
+   "actions": [
+    {
+     "chamber": "H",
+     "date": "12/18/2026",
+     "description": "Filed"
+    }
+   ],
+   "text_url": "http://capitol.texas.gov/tlodocs/90R/billtext/html/HB01542I.HTM",
+   "stage": "Filed",
+   "filed": "12/18/2026",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1542"
   },
   {
    "id": "SB 237",
