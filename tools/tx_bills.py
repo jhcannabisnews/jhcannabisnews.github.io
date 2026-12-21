@@ -163,6 +163,30 @@ def run(session):
     json.dump(out, open(os.path.join(SITE, "data", f"tx_bills_{session}.json"), "w"), indent=1)
     print(f"{session}: {fetched} files downloaded, {len(bills)} cannabis bills")
 
+def hours_old(session):
+    """Hours since the saved bill list was last refreshed (infinite if there is none)."""
+    try:
+        with open(os.path.join(SITE, "data", f"tx_bills_{session}.json")) as fh:
+            return (datetime.now(timezone.utc) - datetime.fromisoformat(json.load(fh)["updated"])).total_seconds() / 3600
+    except (OSError, ValueError, KeyError):
+        return float("inf")
+
+def run_with_retries(session, waits=(60, 180, 300), max_stale_hours=48):
+    """The Legislature's server is sometimes unreachable for a few minutes: wait and try again. If it stays down, keep the
+    saved list and exit cleanly, but fail loudly once that list is over max_stale_hours old. Code bugs still fail at once."""
+    for wait in (*waits, None):
+        try:
+            return run(session)
+        except (OSError, EOFError, ftplib.Error) as e:       # network and FTP errors only
+            print(f"{session}: Texas server problem: {type(e).__name__}: {e}")
+            if wait is None:
+                age = hours_old(session)
+                if age > max_stale_hours:
+                    raise
+                print(f"::warning::Texas server unreachable; keeping the bill list from {age:.0f} hours ago")
+                return
+            time.sleep(wait)
+
 if __name__ == "__main__":
     for s in (sys.argv[1:] or ["90R"]):
-        run(s)
+        run_with_retries(s)
