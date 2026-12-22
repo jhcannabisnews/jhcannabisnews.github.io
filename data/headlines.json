@@ -1,6 +1,346 @@
 {
- "updated": "2026-12-22T03:45:10+00:00",
+ "updated": "2026-12-22T17:54:52+00:00",
  "items": [
+  {
+   "title": "N.C. House lets sweeping hemp restrictions die after caucus debate",
+   "source": "Richmond Observer",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaE1KcnJUWmxsZ08yOWV5Vy1MMUg2cFNsanhsbjdwRmVmb2xTNVUweUZnOTRjRTZEc3c1OEU1OWNLNDllaDhZWEZ4cW5tWGR4Y2t3MlZGRnhVLTRnWWJxZkdYdG80ZUxQUVhPUlRnU1M3QVZfWW1abTRpMkpVTmdpZGk5d0JtdGRubjBrS1NrMEEyZkU4bkRvZ0d6VGI5OG55akh3ZU1KbFpoMjZPQk95Wkhn?oc=5",
+   "published": "2026-12-22T17:28:34+00:00",
+   "tags": []
+  },
+  {
+   "title": "Anti-Marijuana Group Cites Medicare Medical Marijuana Expansion in Effort to Revive Lawsuit Challenging $500 Hemp Program",
+   "source": "The Marijuana Herald",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWxabXNWNDcyR3IxczJGNlU0ckVRekYzYVg4NkpiN0daWi1YYldtV3Y1RE0yMkJqUUthMEc1SjNTOXNJUTBYeXdPWGVYWVUyZGtwMmdwQ2F5c1l2cEdHeDN0dVdpdzFub0twTUVnbWNQMk9EQ0t6R01yd2pGUmxxMXV3?oc=5",
+   "published": "2026-12-22T16:59:34+00:00",
+   "tags": []
+  },
+  {
+   "title": "New Hampshire Senate Majority Leader Cosponsors Marijuana Legalization Proposal, Along With Second Republican",
+   "source": "The Marijuana Herald",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX2tjSmpOM0JRVHBhclBhNWVyaWNqNlRBQ1RXd3h4azBQYjlzc0d6dTV2QVVMX3k0V05tWWIzY21zdXBNeWptSjhLeUJybjA5dk5XSy1wVVJzU1d2TzZqZ0VHdGt6aDdQVDNtNEJ6UXU5TlE3NExsUG9lSkJGVHAtbkRBMTMzSExnRzdabHBteXhuUVNyOGQ2YjN5TERsUlU3MWtTYnhCY1FkUjI1OGxub1hXWG5SUElXazBZZlVlMTdBaXhqVnN1a0lXcVJaR1BuT3ZGZzlOam5PNXZQaENibHBn?oc=5",
+   "published": "2026-12-22T16:59:34+00:00",
+   "tags": [
+    "New Hampshire"
+   ]
+  },
+  {
+   "title": "Pillen Signs Off on Amended Regulations for Medical Cannabis",
+   "source": "KTSA",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkw3YnFQS1owQVpKODFUb044em5NNER4a1hzT1Q5QmEzVjhDV3lyczNGMVlKOGJSN001OEE4NGhMTXAxX1EzX1o5QmRXMjJZaWUwZ0ZEMm16b3VKMVhpNWRHeVNheV9ZSktLbjBlTFBMTGVNTUVvMXdQTzExN3Z1eEhVazRTNkh2THp0ZmlkeW1NaWh1eVcwRnNzZGZmd0xnNnphV2UxTW9zOS1XZXB5Rkt5ekE?oc=5",
+   "published": "2026-12-22T16:09:06+00:00",
+   "tags": []
+  },
+  {
+   "title": "FinCEN Replaces 2014 Marijuana Guidance and Pledges Enforcement Forbearance for Schedule III Medical Marijuana Banking",
+   "source": "Regulatory Oversight",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOHNtV0c0dmhfcmdsaVV3Sjc0aDU5YmhPNXZBWWJVcExQWkY5aS1iMUFrUVdmZ0NZM2VyUGQtVTYza0hkczZ4RDBQeDlBVy1wWm9ubjBFWlFTYlRGZFA0OW5TbHdRb3ZYSDJDRlU1VGFIUVBPU2JVcHVtUG1GNGhQZGQtclhNc041b0lIaUVVc3p4WUo4bU5fOEJPeEljM0psQXFMS2RZSUtwZEE2UmYxMXFFRm00V1JxVnpkTGtFNDlJNUlWZnNzMFdZRmoxUll4VGYtUmY2Rkw5UjNyUGp5MjcxT2NlTGZhSTh2X1gyQXI2ZVZJRkE?oc=5",
+   "published": "2026-12-22T16:00:20+00:00",
+   "tags": []
+  },
+  {
+   "title": "Nevada's new laws cover everything from cannabis to parking",
+   "source": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWENucC1lQ3hTNGlySVFNMDJRcmk3TU9leWQ1c3l4TjJiYnZfQ1JBRExMaE1FMnJILUVGMEp5dFpjX1BOQllkVzdaRFk1WHY0eEQzQVBGNXV0Q3VpUEpoTjJCUGNBaW1tUEYzNEJQUFJVV0hRaFBNLWJObjNpMkxlc3BDOUIxaGZIQlE?oc=5",
+   "published": "2026-12-22T16:00:20+00:00",
+   "tags": [
+    "Nevada"
+   ]
+  },
+  {
+   "title": "States Ignore Federal Hemp THC Ban",
+   "source": "Center for the Study of Federalism",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRmxLR0pZWGZIbkpVWmw4MHhCNEpQcVR5LTVtdWNjUmMzdGpaNWQ4Y3A5aDlHUkpiaG5kTi04QkNTTW9HdGlNTFEtWlhRaW5NZEhHakI4Sm9FMDVZdW1yNG1kSEpKU1RiZWJkc091ZHQ1UVFuXzJ1UGdKUQ?oc=5",
+   "published": "2026-12-22T15:41:52+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "St. Lucia’s Official Marijuana Industry Could Be Up and Running Within Six Months",
+   "source": "Caribbean Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONkFsOUNpMm5BUEIzb0t3bUMwdnVtYWlUUmtCak9KeXp2UXZjbVhYREZwb21oTXBzMnlYUTBmREQ0ZTNxaE03MUp0REcwUmNlTmZjOW04UE9RZTEzcnBFSVdLa015MVVIa1JnVjhBZU5XSFZuS1hYLTlXMDEwYWJKM2ozSmpoQzJmakR0OGxXSEpFM2dQeVU0ekRIOXc4WXJTdTZIanZkX2RUX2cxUU5KaC1tbWw0bVFnbmw5Tld3cWRqLWxkTnU3SVhaNV94anM?oc=5",
+   "published": "2026-12-22T15:39:04+00:00",
+   "tags": []
+  },
+  {
+   "title": "Fincen issues updated cannabis guidance, but relief is limited",
+   "source": "American Banker",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1VOdFM5X0FLNzJGeE14MEVSWFM4ZjA5bWd3Sm4zSWRhQ1FaNGljQnl2QTctLWtBc284a09oazVxVlZrWDZUeGpUc1hKWXBlNGZtemFQZHdOZmpLZElzaW5vNmVxT0xTa0gtMUhiSG8yamMxSzZjUHQ3NmYwR3g1dVV6cjRuczh6aG8tVkttMTdEMW1CdXY4NVlNT0UzUQ?oc=5",
+   "published": "2026-12-22T15:25:35+00:00",
+   "tags": []
+  },
+  {
+   "title": "The federal hemp ban is a masterclass in cronyism | Column",
+   "source": "Tampa Bay Times",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXpYdXl1NFFUS2dmMzVDWEludHpmU09wbTB2Y0NfZWdfSTZwdTdlelpUMjFpdzFWYUJlZmVMM1d5SkVYQjJ0S2UzaXRORUxHSGpFWWJCYll6RVBkSG5Oc1QzVzQzOGdhUmJad3VQTUxYUktzdTRETVBkcDQ0QUJoVDZpaEFOYmo1SkNzTl9PLUNuamM?oc=5",
+   "published": "2026-12-22T15:08:57+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Marijuana Businesses Tell U.S. Supreme Court Rescheduling Won’t Resolve Constitutional Dispute Over State Licensing Restrictions",
+   "source": "The Marijuana Herald",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU2wtS2xSNGlQN0JZRnY2NDJsSnU2bTB5dkdvU0JwT0FMMElvT1UtY1pxc0x3QVVXR0puNFlDbGFIR2ZFNXN1MEVCekVkc3FHN3VYLWs5SjRJcnVqUkh5Yk9fd1FLODVhTDJ2U0pIeWFiVEVsVEN0U0lHdWhOUFVLcG40SlBqdmVmeWVnWkVfODEyR2RHN2cyUlpxa1VvbXlVNTNxOGtCY3Y5QXdGV25BUklIYkJJQWQ1dVIxMnJvN2VMUnM0LWg5MDB6eHpkSzNKWGRjdXEzSzVsdTRFWGxyX284Tk9VanRGbmNEaEV2NGVpenI2UmthZC13?oc=5",
+   "published": "2026-12-22T14:47:29+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "New York Bill Would Pay People $50 for Reporting Illegal Hemp THC Beverage Sales",
+   "source": "The Marijuana Herald",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUJBdlZxdHJLdVRGM1NiM2tIc3BGdWNmT2syTGpyMHhqd0FUWGR6VlRMemNNMEZmcTNzckdGZGxPNzdIclNYTVF3ZE50ODlnR1JUNzFGcXg1UlJZVTVpaGpzX3lsZ193cUJKaFNNY2p1NGtCaGlJemVtNjl4SUdqZmRHcVprU2hMWkVTRVNud1BNYjNRbERIdmlMbFFDM1ctd2M5R1BYdEU0blJBSmtaUXVLbldOazVVcFFz?oc=5",
+   "published": "2026-12-22T14:47:27+00:00",
+   "tags": [
+    "New York"
+   ]
+  },
+  {
+   "title": "Medical Marijuana Patients In New Hampshire Could Grow Plants At Home And Possess Up To Eight Ounces Under New Bill",
+   "source": "Marijuana Moment",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ0V5Wk1UdzNDa0xxRnpNTlFFNG1wOXpzcjhjbzdndjJ5c2I2d05MeGNDTG9RdWNmQjhNZUNpenE5X1JCekdRQVBkNDVKWGp1ZndaelZBVkt3NlVYX1FsZE4tVnRUZHZEVGxscWJnd3dUbjZkNnROVlY4Xy0zVVRDbG4zOTVpVW8ySzVGaTZQMy1Bb29UaC1vVVl2SnJVMjFSeFRvOUlNWExsV21xM1VaWThPa1l2ZGdwQTJ2dHM2MjFWd0ZZMzZZRnFtNkRxTFJnMzRfZVdocUNlaWxsVEZ3VVNn?oc=5",
+   "published": "2026-12-22T14:37:07+00:00",
+   "tags": [
+    "New Hampshire"
+   ]
+  },
+  {
+   "title": "Utah Bill Would Allow Interstate Medical Marijuana Commerce Beginning in May 2027",
+   "source": "The Marijuana Herald",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Ym80Nll2RU5rSDNPVjRGakQwWV96NWZpXzZycWZVNTE1czNvZWNtOFlacDlHQXVWbFQ1WU5aRFcwOFB5MTJ3NHgwSnZNaWRrcVZtREUtZV9oNFNUcVNCR0VhXzNUY2RUd3JkbHlKaEI?oc=5",
+   "published": "2026-12-22T14:13:28+00:00",
+   "tags": [
+    "Utah"
+   ]
+  },
+  {
+   "title": "Three men were caught in Lviv selling cannabis worth millions of hryvnias",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0V3Q1cxYktzZnB4T2tJOGFxNnBPdENPdjcwUXdvemtEREtwekt0bVRvaWRKVE1zWW5pWjFGRzZmeS1iZ0psSi1weV9QUEdaS19NSWVMVWpsRHJNaXlONER6cFRLZDZOZ29vTmdOMWlnR2xoVnQwbENVeks3RkNpWFVGbzRwYXBhTXQ1UTk2dV9ERDNsLXllT2E0ZVB3b1U?oc=5",
+   "published": "2026-12-22T13:52:18+00:00",
+   "tags": []
+  },
+  {
+   "title": "In 2026, Mass Cannabis Proved It Is Here To Stay—But Just Barely Advancing",
+   "source": "Talking Joints Memo",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmZVN0ZTZE83cFo2Tk1adU83RmE0MzZMdHdHQk9IRGk4WUhwendLSHBjMVQ3NkNwNkwtY25vUTNFQlNFTmp2REJuZkNybUd4amFzVXVJSzRtQnRBZGdocVktWm5JUGY1VGFFaXJhcm91OVkyV3VBbmt4WnZmQ0xzRHpEckpLU2Fad0RYQXAxXzBRZE15QklCU3BXcFNIN0NnSm9qajdfTQ?oc=5",
+   "published": "2026-12-22T13:36:52+00:00",
+   "tags": []
+  },
+  {
+   "title": "Legal Cannabis Sales Top Five Hundred Million Dollars In October",
+   "source": "StratCann",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenFSc3RFdDl3UkM0d0N0LXhoV1lXcWFVUHl5SlROVEVxYVFGeERWQ1Y4MG50UjZOczZlYlV4eUtPZDVxdFhlY0hPbVZGZW1kZWpPY05DcFZhNHotTU9Eb2ZnZGNpS1ZVQTA4bC1mVE5LdmdRb1RtRG5JTXdWS2R1SE4xY2JmZmNYQ0pyR3pPaWxDcHJVdWh3?oc=5",
+   "published": "2026-12-22T13:34:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "Lt. Gov. Patrick hails federal intoxicating THC ban as vindication for Texas SB 3",
+   "source": "MMJDaily",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVBaWFBhaF9IMjU1M0dFejFPTi1qZTNydTRCcFpVbUhObjNMYzJfUWRjUmp2N3c5TWNRMFpsbm10MzB3cGM0WlYydjUySldLVmc4ZFduUVpkNmdEVWowVjNpRWtLSFQxd01adHdpZU9jN2FEamh4WU5BQ0lFczdfUUtJSFpwQnBHR1FtRzhfVld6MXU1bEx4UFRNYnhFNTFubWZqTjFNeTVObU9MM1pwUFJDdldtbm5aamdXWHlR?oc=5",
+   "published": "2026-12-22T13:28:52+00:00",
+   "tags": [
+    "Federal",
+    "Texas"
+   ]
+  },
+  {
+   "title": "Florida hemp businesses sue FDACS over federal THC ban enforcement",
+   "source": "MMJDaily",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU04ajVaYThETE9NM2hWVy1GeE14TElmblNqeFJDM3dQOEZBdFdOX3hPYlNSRHpyZTRIWS01VHd3eno1MDJncjZnRDBETkpSNllIRmdmYmZQVTR4SUFfTlAwZDluRjNHcThwLTNNa19VRTQ3SC0ycE42RW5WYmduOGhfdVJpaE81ak93bGJ5M1l3SUx4X0NhTjhtRWdQb3hyOVZRc19NTVp0a2ox?oc=5",
+   "published": "2026-12-22T13:28:48+00:00",
+   "tags": [
+    "Federal",
+    "Florida"
+   ]
+  },
+  {
+   "title": "Examining the potential for cannabis in Tennessee",
+   "source": "MMJDaily",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVV2UldxQ212Tld3ZENWaXpaTkRmVElkMjRWRExWZk5tb0k2RXI2bmZBU0U5S3dPTFhEZ2dDT3Y3MjZsWVp3OGVNQmgxcU5KeC1PX3VzTzB6NVAwUHFQM3ZENXpjdk5QRjRNTFhmTjBGUHNYRHdyWHB6SWpWY1JqblBNWEw1NFRrLVFXU3pEUzkzM3JhVUE?oc=5",
+   "published": "2026-12-22T13:28:10+00:00",
+   "tags": [
+    "Tennessee"
+   ]
+  },
+  {
+   "title": "DEA judge recommends keeping non-medical cannabis in Schedule I",
+   "source": "MMJDaily",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTA0eUFKS3VjeExvUjBXQWI0NWlEdXp5bmV4dnNRMVY0T1hXOTVMRVp0SVAwSmRMRGRCNHlBczJiV0RUQzJZcnhON09oR0pLZW8tR3VITUZPTmJWVkk4aWtoOHB2Q0tSdndxVWxERXJQaVF0Q1hlN2ZZNXRIeVI5RDFTX2htVTVaVUo3SkhWNGlYNy1ETDdsLU10NXk5WVY3STd3VTRWc0w?oc=5",
+   "published": "2026-12-22T13:28:10+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Firefighters And Rescue Workers Who Live Out Of State Can Now Register For Medical Marijuana Protections In Maryland, Officials Announce",
+   "source": "Marijuana Moment",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2wzeTRGbi1icXJXX2FBcFlXQ3JFdWpKQXJvM3hkUDRRUm1CVkY0akllTHNFcHJOWGg2SW1ySjlLN3I2dEU5cWp3RU5KZ0JJRHJsdHVLa29kTEZlQnVJOUFzNVByN1p6d05EOUNCay1VUF9WS3JPaHY5Z2tlTEJNcERWQTJKSmdqNWVRbkRueWR6ZVdVSWcyY3Z3c3MtRmk5Tm5NX1NuQTRPay12QVNkaXFyQmE5WVlLakdpVDJKUHFOb1pIY1VUandJNjM5RkJwZkhTQ3BwWjlKM1ExSVdUWlNPZlQwcUVNM2JVdDdYS2kxeE5EbjRfOEhVQzM?oc=5",
+   "published": "2026-12-22T13:21:52+00:00",
+   "tags": [
+    "Maryland"
+   ]
+  },
+  {
+   "title": "New Texas bill would expand state medical marijuana program to allow cannabis flower, full doctor discretion for first time",
+   "source": "WFAA",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVmxvbGlIblRVaVhQUUdIZDJOcGltWEdWSHpTZGstY0h3VmVES21rNkc1S0xlMnBiSWVYU3E1N3JJdWRJbDRTR1NWNTZvM2dESjVCWEUxQ1JzU3ZadWJkLVJMcFJhOE1TTHRHRzQ3UDcwRG9rN19rbEZJTWdxbXpvRnd5ZGE3OTZSeWl4cnp5aHNYTVJ5OUFwX2JwdEJOOTl6TmFGNFdZTGZOZWd3eTZjdXJaZ1dIQXkzX2Q0NWRCRi1uV3pKZkQ2djd5YjVjdkRUWGJVVEdLRUFlQVhvU0Z6MFFiTWE2ejhqR3ZuZHRxWmdyd1B3OTY0bGJmVFN1QQ?oc=5",
+   "published": "2026-12-22T13:05:06+00:00",
+   "tags": [
+    "Texas"
+   ]
+  },
+  {
+   "title": "NORML Op-Ed: Dire Warnings Regarding Cannabis and Cancer Risk Are Neither New Nor Definitive",
+   "source": "NORML",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTRXTlI5UUlPcWZCMHJHT0E4enJRd1lGYkNjUmtZY2RlZmxNU3pHQ1Z3Q28xcHRWYUpiRTVISHZEUGxWRjhLS2N2SDVqSWxDNC02N1JjeWtRX1JyUmh3a2ZFZE1qbGd2amJtS2VUX0xCVnBTdEY5T3FJU1U4bk5oRS1NZEx3WTYyUnd4dTJfdEgxcFZZOWVaYnhsUVZ2QUtDRmNxeS1BbzVyd3RrWmtOWnM1WWNwWmhMT25MMUlDTFRsVlhj0gHKAUFVX3lxTE5WY280ZEs1U0wxaWRPS2pobldZa09YMjNjamMtb1diQ0VHa2dxUGxkbG9VMXR4YWF2RmdIUHUyMnBiVkpoYzYyLVhkR1ZIRzBWTkRGWU53VE5LUXBTV0NUUUFrVEN0cldVU1E2ZFJueGM1MTBaajBuRHFxeHc1RnVtcEFnb3VFRHEwN05rU0RYRF9qX3kxbjRxUHNOajVlSlJjX2ZldkVGV2YwQ1NyaHVxWlFXUVlXaTZWaXhzYVQ5UDRtTGJOZEt5eVE?oc=5",
+   "published": "2026-12-22T13:00:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "8-Month-Old Baby Tests Positive for Marijuana",
+   "source": "Scioto County Daily News",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMlRkaEJCd0tTdWIyMUY1c1F4WGZrMm1ITWg3NThfQ2VCZGFTUkstSkJJb2RtU05WZTU5X19ZdjN4NUZMbGNLSkROczRlbE1WbWJjUUd1VXNkQkpUZjZ2bDFXdVQxck55amdoMnQ1Y0RWRkVBcGkzNUo2cFpaNHhCMU9pbFV2V3c?oc=5",
+   "published": "2026-12-22T12:54:43+00:00",
+   "tags": []
+  },
+  {
+   "title": "Confusion reigns as some states try to protect hemp following federal ban",
+   "source": "Kiowa County Press",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSk90c3BBSVoycmloc1NBWVI2OHJkZVhTOUF4b1hNSVJrcWJwVFJyZ3oyQ09oRFFkdlBESzhtc1BmRm1mLXpUSkxxZDNVZzhiSzA4ZFJEaHJVWjFvdEh2SkVOTzZWVkUxRUpDOC1pX0JUcWpLNVlEak9uRFE2aU50Wi1NVkdHcjZMZWdaWHZfbUVuaGphd29mVXR3YV80TTBNSjJCMXluNA?oc=5",
+   "published": "2026-12-22T12:41:45+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "NH supporters of legal marijuana see chance to pass law in 2027. Can they get veto-proof backing?",
+   "source": "Foster's Daily Democrat",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG9ZWXcxWEk1MmFvTXRuU1dvX1YteXZHdzJ0bU9HVnhaYkdkTVd6SGhscnRBRjVmdlZPbElmdUJMTFFGSFdZMlQ4SjNxYk45RlM3dm1jMU5XcWJiWGJIZzlBUFk4a0VVMXpHYVpmYVc1Wk0yQkdfZDBJTGswTmx3bk5MZU5wd0kwSUNEZDdBeG1OMExxMXYtYjZ6Qmh2TS1CbmFhaTgtbkZwZw?oc=5",
+   "published": "2026-12-22T12:34:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "Cannabis rescheduling now up to “just say no” DEA chief (Newsletter: December 22, 2026)",
+   "source": "Marijuana Moment",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU25tWFRvZWkwb2ttU1I3TUpwcmtGaDNpcF9UaFRwYnJ3bEh5RWlnRlBITzFzdWJvdDJERUxtSTNoaHh3YklHSy1WUi01b0xEMlQzOWRPWTNtN1hwT3R1RFR0Q2xhTXE4WWl4ai1tTFhjWVduNm9HeElKRFFTTXRYMURTckNTS09kQnBWV3BhUDdhVVFaM3play13ZFZDc2hUbm45cWJHVVVZTER1UW9VOWVmZC0?oc=5",
+   "published": "2026-12-22T12:26:52+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Cannabis Group Asks DOJ To Investigate If Beer Giants Made Private Agreements To Limit Competition From THC Drinks",
+   "source": "Marijuana Moment",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVI2bGh2VnA5cXFpQm1IMGsyeThTMkhpNFVsSHVhWXNhT2xHMHJvMng1OWgtbzJDNExlXzlYMmczekl1SWFkeUZYOTBIWk1UcmJLTmk1VWdKbS00OXE3cUVSeG5USGlnYTBpdmJ0S0V2ZlZBUV8taDZRWmMxY2hqejlJeXZpdVBzS1NEaEtVaGRiTXRaV25CaUFQdW43Q3lLZUpmUEpod0JsaEtFaDAxelM2TXlacGtNdVllV29YNEVsWXRzZmlKejdEZ1lrSkE2VzNmaWlyWUJnZmgya1BCbw?oc=5",
+   "published": "2026-12-22T12:26:52+00:00",
+   "tags": []
+  },
+  {
+   "title": "Saint Lucia Gives the Green Light to a Legal Cannabis Industry",
+   "source": "Newsweed",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZVZoZFFFbTRQbVU0NzNRbklPczd2U3BHaVF5XzZJWDluV0hxWVZvNXVCQmVXSzZsWHcyNTIzaENGczgxYkN3dTZFUUt4Mmg3RlUteDExOWVadFhwdmdET1pHRTBJa0EwMk9MMkRMOFkyYkJTZkZURE1rcWVfTHQxbjdkamcyVGRoTmZN?oc=5",
+   "published": "2026-12-22T12:11:50+00:00",
+   "tags": []
+  },
+  {
+   "title": "Missouri marijuana license winners were paid $10,000 each to apply, filings show",
+   "source": "Missouri Independent",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemxQOG5HcnFuVXdJMVpWbmNvWXZQLU1sX3RYcHI0QlhFQjcycURQRlFicmhoZnQ4am9VSWRMekxxYzZ1VVQyYnFVREluSldyUUk2VUt6YVdSaGI1Tml6Z1Z0anFrbXNLdTRBbVI5eXlCdFdSV0NNZW9hNmdXZS16OVVJY0xuSjRkbERMX3A3UWdYckJyUkRsd2ZvSm5uMUNDVTl1c2hRRExRRjZQMi1qajBPbjk0elhGQ0JRN2dR?oc=5",
+   "published": "2026-12-22T11:56:32+00:00",
+   "tags": [
+    "Missouri"
+   ]
+  },
+  {
+   "title": "See how much Ohioans spent on cannabis in 2026",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdEJEMExGaGxVZ29oMDZ0aElzNUJFWGx3bXZDTmRncEw0bDQ4V0d1WnFVVDJlQ0lwN0ZRN1VyLWRRc0V0cUpRdEtiNWV4a1EtOW83dkFuY1pVMDBFRkRET25XOWlFNmJTUzY4dUNxR09IZ19CVlZHTVFpekVrM0xPcjJwakhrS3VUZ1ZRN3hR?oc=5",
+   "published": "2026-12-22T11:30:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "No Cannabis Flowers on Insurance Prescription: What Now?",
+   "source": "Hanf Magazin",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblhXS1NPMlBaUl9kRjJfRFl3R1lhTE9kdDk2Q01lMFlPMkwtT1VqRDdrbDIxdTBlMFJSODg3a1lBNkFBNmhYVmRsWkxZQlJiVG9JTWRCYjdZS0pHS05SMURlWUd3dVlWQkx6ZlFXWmRQMHVQd3h2cndwMjFmTmhNMWhDcjZYZVdKZEVkc3VqUWl3MkRVOUUtSA?oc=5",
+   "published": "2026-12-22T11:01:05+00:00",
+   "tags": []
+  },
+  {
+   "title": "Hemp ban hits Tiffin boutique",
+   "source": "Advertiser-Tribune",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JWDB2c2UyZkw4aDY0S2xFWjU4Q0NVU1FOWDhhaDZqVDMtU05wT3p0RERaS2w4X1E5Y29ZZ205cG9PQWNsS0NCQjhWRVV5Z1dpd3BQN241VEEyMTlGbHhnM2pSOHRqaS1qZzFsS3ZyZGZVdjU2NllDSHJ2cS1pTmc?oc=5",
+   "published": "2026-12-22T11:00:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "‘Year from hell’: TX cannabis businesses face another round of THC restrictions",
+   "source": "Fort Worth Star-Telegram",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHM2ZHUyaEprT1ZXMUFEWk5nVXVDd1F4OGVkZ3R0NHpyMEdFeDlRdU84Z1JQMGtJMUF3YVVpbnNiVGQ5MEhsTmVGaEMxV2N0TDI5Y0tNRDFPUzdPbUIyWkd1T3MyOTlxY0x6SzZ1S1RPY2RKQndwTUlRYWpnTTB2VDNB0gGCAUFVX3lxTE5xWTFXeFBPaXBkUGpwQS0wcUJ0TS1ranJSMllmTnJvMEpyeDZ3ajZUX2p2MUotZnBZNUZ2OTBVNHNmVkJxcDJiMDg3ZTR4ZXl4Q2luc0lKdFRHMXNxelpaYXNsSnJfNW5aSTM5anlfR1plODBlX2hCd2tndVFseVk4QlE?oc=5",
+   "published": "2026-12-22T10:55:00+00:00",
+   "tags": []
+  },
+  {
+   "title": "Is it legal to smoke marijuana in public in New Jersey?",
+   "source": "Bergen Record",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUUtpLWZUQ0dEYjBucVVFdUUzVEJHaVd4dnV3am1pV2VjWmFCRlZ0Xy1qdEZjN1NuMDZNRHhaTVQ1eTRWRWZacjdNV09VX2ljU2t4d2pOa1JJQ3Z4c0xOVjk4R25xU3B4YVIwNDdtRzNsekZ2dy1Pa2FpRWtVZklya0xCUmppS00zRWJoNTNnWUZNaTJ6d0R5S0tQTVpNMV8wVTc4OEY2TXFLRnIzNld5aVpjeUlCQQ?oc=5",
+   "published": "2026-12-22T10:42:00+00:00",
+   "tags": [
+    "New Jersey"
+   ]
+  },
+  {
+   "title": "Hemp Industry Looks to Stem Bleeding as Federal Ban Takes Effect",
+   "source": "Bloomberg Government News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaHdFVEYwNWRLQVh1UXBKRlFtelRZQXRuN2lTZ1VXUjUyOWdUVmZVaGlWeVczQkJRMVZuUkM1QXhOamtzVUU2N0tkV3RvMXhSMmtHZVJIUm1LallhWlB0NHRJSlJ1TkZwQWY2VDF0cWdaYjNYLUUzTmgzUFhPbVUyNmF2TnQtU2ZadnVFQ2hMWUJoQk0zYlpwSmtCN25Zd0ZsTEVyWV9qNHM4dWYxdWd4LWZB?oc=5",
+   "published": "2026-12-22T10:05:00+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "DEA judge recommends keeping recreational marijuana in Schedule I",
+   "source": "Jefferson City News Tribune",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWI0YWh1VDZXaXRWYlVHRE5ZejhQaUxlZE5IbmpjVlh0S0JkdlVhQ2thY19FVWxHNUFzVFpyYWpmRGZoVUxKZ0pucEVzVFh0MHRNSUc0UW0zYjBpN0N1UWIwWVM2c2VRYkNmTVdRRmd1WjdfN1VsZjVYV1Fibk44THEwNGkxUVA4ZWVNWGdEVVE?oc=5",
+   "published": "2026-12-22T10:00:03+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Federal hemp ban impacting area cannabis businesses",
+   "source": "TheDailyNewsOnline.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORXgwNHkyemh0MHBvQ3Y0VHJTR1ROZzJJZ3dqZEhHMmRITmt6RTh6VHhJaWNGaEJod0NSc21DWDJWZ3ZiVF90RmxmUi0tTmdCRHpyUlB5UjRkNl9CbmtIc0V4dENNM0djOTI3bHBlQ2Q0aDNDM0xOU29uNDdyeHFZM3RPakVfOFkwWkFneFZTV2lBWGhEZTNMbURKcmVKdEppUHR4UmFudWc5WTNKZUVXVHNKMUNHTndiVEQzV0s5NGEzZVFrZnJOc1RjMXhEVG40cmd2M09Ca0M?oc=5",
+   "published": "2026-12-22T09:30:00+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Federal law bans THC drinks and other hemp products",
+   "source": "Anna Maria Island Sun",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xaWN4VkRNdG1tSHRuRGN1YmVMSHFHQzBpU0Uyc1VPWFhISDR2eDhUWlg2RF83NW85amoyVkR6NDBqSmx3NFZ5VDUzNjlCY1dvRVFPM3IxODJyd1hUMjFNQUNWX2tMTHU3Sm44b1JVUVpNMGdKbXYtZ1dzaw?oc=5",
+   "published": "2026-12-22T07:50:43+00:00",
+   "tags": [
+    "Federal"
+   ]
+  },
+  {
+   "title": "Red Deer Holiday Hosting: Alberta’s Cannabis Rules",
+   "source": "Todayville",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnoyNWhtNmgyRTdvUkFnTFV0cUc0X0xYbGlyYl9EMVRjRjRfaVBpRHFTQUE5TElFQzgtWTBDMWYtOG44T3NyWlA2VjJNWmJZZkhETzJDb0FWYVNXbVNrV0Q0aEwtVkpiREcwODVnQWNYS3RJemtpdDBaYWpIU2NTQ0ZB?oc=5",
+   "published": "2026-12-22T06:45:52+00:00",
+   "tags": []
+  },
+  {
+   "title": "Susan Homola: We now know weed is no pot of gold, just a pec...",
+   "source": "New Hampshire Union Leader",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnA5T0hhR0Zsd3IxMUptSjh5SmZ1WHJod0VyZjJmNl9FZ2ZTWnl5VjZNUVlGSGU4dlNzVGVPRDNJeEhhQUkyazM0NkdYOEpaRC1HZDFKZjBKdzZ5WTRveDJzY2FSbmFxWi15dnI4X0c3SWtEcVJnNE9IQUphbWUtTVBXekd5TkRIR3NZSWItSDN2ZUMyMUJGM1NkbDV5b3I1VmhXREJ3X01xV3I3UUZ6aWdNM0dmdkZlQkVZMlVWVDJIWndzODNj?oc=5",
+   "published": "2026-12-22T05:00:00+00:00",
+   "tags": []
+  },
   {
    "title": "As Texas tightens THC restrictions, medical cannabis provider expands access to patients",
    "source": "KVUE",
@@ -41,7 +381,7 @@
   {
    "title": "Florida hemp companies file lawsuit against the state for enforcing the federal ban",
    "source": "The Apopka Voice",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV09JaXZ1VUZHeWl3b1d3Wm5MdXcyR1VJZ1QwclU0cEE1cjhzVEpqR1NrNldiSFotTHNIbDItbTBJN0Ytd0lVUGZnSy1ndnZiQVRRVl9VbzBNa25qcjRZSVFYU0xhZVJXaGU2MkJqbFZXVmxCVm5veWN6M2pWSlNjbG9WT2dwQ2RZbFRtMDBySGZBVUJub0p4MUE3NWJoV0I5U0NmRHFNTERGUEhHdENLOUpwbGpYSFlicU9QYkR4ZDF0UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOE52X2JHaEYwQUFOSjVQYm0yd0J0YV9KV244bjU1cFFpbnQ1Uzgzc3c2T1lMbVBCakxDbm1JNHYtTnhDcTlXYlJxWjh3Y3JiV2tlekFNRkRZV281X1ZTVUVuXy1YVDRyYnRCTThhMFE0OThqbXUwV3NXWmVkaTJ3enBodzMtSVEyYmJ2dkRNNWNNcC1iWmJUcHBJeFZ3RC1Jb1k1UlgwXzFjeERjYW50cHF4cXc1N3l3RlRJODJRV0E5aWM?oc=5",
    "published": "2026-12-22T01:44:35+00:00",
    "tags": [
     "Federal",
@@ -53,6 +393,13 @@
    "source": "WIBC 93.1 FM",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2dHcxNF9LNVdmci1DVjMtenZwMlJMZy1TU3BFYWc2ek42NlU2R3ZQeGZKU0dqLUo3MUg3OXRtN3l2Y09JRzl6MUdrYjR3bzVtZl9yeGg4VjI3dzY2U0lLNTNReHFxeW42ZEhuWVBkU3REcW9mOXl5emYyZHlqbGs?oc=5",
    "published": "2026-12-22T01:39:34+00:00",
+   "tags": []
+  },
+  {
+   "title": "Daily Cannabis News Brief for 12/21/2026",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTBwWHdHNkpmV3l1dXRZTmREbHVJQWd6ZWJsdmNIaXZzY053NkFBYnppc1B6ME5GM1E0dVJwT1VNNV9EUWFxRTR1Q3BOMzVpM0g4STQtVlo0amxWTUVITDJpem1fR3NXSkdFNTlvN3BCeUllendyaG95RE9xVTljS01zd29PcUFFU2FodWxKTTgyN2Y2dmJVYm9hd2w5OWV3WjVQMGVkWWxXaGt3YkE?oc=5",
+   "published": "2026-12-22T01:19:14+00:00",
    "tags": []
   },
   {
@@ -70,13 +417,6 @@
    "tags": [
     "Federal"
    ]
-  },
-  {
-   "title": "Daily Cannabis News Brief for 12/21/2026",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTBwWHdHNkpmV3l1dXRZTmREbHVJQWd6ZWJsdmNIaXZzY053NkFBYnppc1B6ME5GM1E0dVJwT1VNNV9EUWFxRTR1Q3BOMzVpM0g4STQtVlo0amxWTUVITDJpem1fR3NXSkdFNTlvN3BCeUllendyaG95RE9xVTljS01zd29PcUFFU2FodWxKTTgyN2Y2dmJVYm9hd2w5OWV3WjVQMGVkWWxXaGt3YkE?oc=5",
-   "published": "2026-12-22T00:32:16+00:00",
-   "tags": []
   },
   {
    "title": "For the First Time, a Majority of Americans Will Live in States With Legal Recreational Marijuana Sales Starting July 1",
@@ -107,6 +447,15 @@
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcXVfaHd0NFFsSVFrSjFHSFAwR001czFZUTFDWlNUY0liUnJDU1M5Q3JZZnRmNmphLVlMRzFOdTBOVU9LcklIdDQtckE0Q1NpT0JUOERSanBhTkdJTEZUWDVmQ0wtbzEwb29KeDJrNXl5S0MwQUlESTQtSURFTTNiZFlNQlFZZU80NmpjN0RaLXB6ZXJqLXBtbXdLXzhSbGRMSWs5SGV3Uk1hVnEtNTEyVFNWNDF5U1czRjhoRVpNZk1JT0xzVDhRM3QyTWx0WVl5YS1lUDMyWmR4TFhoT1FtVFR4ZkVMcm1JWjU0dDctSHNVOUVmbTB0WkQ1bUVrdmc?oc=5",
    "published": "2026-12-22T00:00:00+00:00",
    "tags": []
+  },
+  {
+   "title": "DEA Ruling Amplifies Patchwork Policy On Cannabis",
+   "source": "Law360",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0l6REk5bGI1ZXlLclE5aXdwQzdVQXE0cUk2TjNnSm5Cb1JlUkFIVmRYV2hnTHc5MkhmZFB3Q21rZmxFVFBvWXdDVVlKNDFlSlNVdzlQWWN5YUIwaWtCOHdSbkNqV2R0Qnk4N1Z6dklKWnZzTnJMcDAxbURuNzRMYWUzVjhpcXdueWMwQl9uT2VhQ29aRXo0cG9vSndHN3JRYzM3aHk5X01ndFdzazF1ZNIBaEFVX3lxTFBNRDF2MGh3TXpPM0lzUUQ3TE8xM2J0WUwyeWNaSEQ0MVA0R2dJYzhtaTR6QUpEbTFhUTRGUEdvRS0zS1hlUjY4OFN6Q1JNSHU4OXpDN1V3UjNudk5HbGJRNldvaEkxeXV3?oc=5",
+   "published": "2026-12-21T23:51:42+00:00",
+   "tags": [
+    "Federal"
+   ]
   },
   {
    "title": "Pillen approves amended Nebraska medical cannabis regulations, including $31K in minimum annual fees",
@@ -141,371 +490,6 @@
    "tags": [
     "Federal",
     "Georgia"
-   ]
-  },
-  {
-   "title": "Liberty farm struggles with federal hemp ban during holiday season",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlgyRXpJcVVBZy1fTHBFbFNIM2NlMEZrNHZZanctMXltbHB1OGJsVDhENE4tRU1UZGlWSERjaXh4Q0xWRzFoTXp0dThPQTloMlNXRHVmaUEySXpaa2w2azhWaXF3LTVtSTl3cUpvUEtEaGR5Zjd0RFdHSVkwa2FJdGRvcHF6QQ?oc=5",
-   "published": "2026-12-21T22:40:13+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Nebraska Gov. Jim Pillen approves new state medical cannabis regulations",
-   "source": "York News-Times",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUZTanNDd3dIM2Z3Tllpa3BGSzNwSWVYYUhFTWdSUWYzRnQwNTdNR2xWbWtKa1d4eHc5cVk4dnBlVXdrTEtUSDBrY1ljTHFQUVF6QjNfaTRGdEdKejFWZklyc2RmRFZWVHd5a0ZMTjBoN3psRXR6WmFzWkZmek5BWTROWE5PMW80dmdMa0dibGFIWkdPZFZGWFAzeHVZZ0dyaHRudlBSd3c3ekxNSUNqczVMQUg2QQ?oc=5",
-   "published": "2026-12-21T22:05:00+00:00",
-   "tags": [
-    "Nebraska"
-   ]
-  },
-  {
-   "title": "Gov. Pillen Signs Off On Amended Medical Cannabis Regulations",
-   "source": "Rural Radio Network",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGs1SE1xazZpRk9VdFhiR2w0N21pcG5XdTgwdTZEV0dURmNmc1dva0VJalF2RGZEY25xX0RVQkg0YXhISEZVUDB6YWRZUFhYZWhqYnd6bzhWM0Nib2NvSDhzLVdsLTBvanAyY3d3QmhSM2dSQmxkaE0xY3ZtZXNDY3EwU2pzSkl6cXJBZ1h5aW9HUXFGUWEzRHlyV2VfUQ?oc=5",
-   "published": "2026-12-21T22:02:23+00:00",
-   "tags": []
-  },
-  {
-   "title": "Several States Say They Won’t Enforce Federal Ban On THC Products",
-   "source": "NewsOne",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pemVULUt6eWRWUmNxeC1hNmlpNEJTLUJzMU9jRm9VcHZPQXNWVUdWTndCUTRlRkJlYmRUZzJ0ckVPTkplaGRRTk1sc2hVU1BzTTBMYXVROElLM1JIUkVyRGVhTWxpQjZIZjRjQkxUa2dlS1JXODQ1c2h2M1gxZw?oc=5",
-   "published": "2026-12-21T22:00:56+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "NYC bodegas face a risky choice over banned THC drinks",
-   "source": "Rolling Out",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdG5qSnBfNDM5aXFOODU1LVhQNU1LVUo3RTZZWXZFRmlXbGhMbnpPazNVV3NINFBDUXFKdzdBMjVDam1IZlJKN1ZlODdLRXBLQ1RSSXh4dE5wSkk0ZGQ2TE45S3ExbmRDOUhZTmJETGRGMXdDeDdFbGlzd0JSZw?oc=5",
-   "published": "2026-12-21T21:50:25+00:00",
-   "tags": []
-  },
-  {
-   "title": "Florida Group Files New Marijuana Legalization Ballot Measure For 2028",
-   "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbEduOFFBcUdoOUpyUTBXVjRWTy1wRlhDYXdIczJPVDZMMmtXX2dBX0YtRHBXRzBydTBqMy1zNkp5LVd4SlNodHVUU0pxQTdmR2pwWTBkLTZ5eURtd2JxSEJDTnhtUmVKRF92dlNyZ3RpbHVkc19aX0EzNkI1NDlPYlJ4NVBWeGN3R055WTJLZHl1REtmM3VfeGVEQWVaOTdOMm5pU3kwWGJyVnEwaTlsNURGR3QxWDNtb25qYlAyakVfUQ?oc=5",
-   "published": "2026-12-21T21:48:33+00:00",
-   "tags": [
-    "Florida"
-   ]
-  },
-  {
-   "title": "Sioux Center Senator Doubts Sand’s Marijuana Legalization Plan Can Pass",
-   "source": "KIWA Radio",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa01jZFFXTWxBSUdUTFZRRDVReC1GS1h4Y3FZNWJaTUw0Vk5RUUE1Y0FjREpHTDFuQVhmZy0xTFNkUVlhTjZwQUJZWWNHeGY4NkhKOU9XemVMUUZxVUU5OUlsNU9PX0J5d1NRM2ltVDA1bm02cmo4MUM1UjhtZzk2NEQzVWpLaWJJeGF0djJoZE83WVZybktzMUpoUF9yTmM?oc=5",
-   "published": "2026-12-21T21:28:48+00:00",
-   "tags": []
-  },
-  {
-   "title": "North Carolina Voters Should Be Able To Decide On Marijuana Legalization At The Ballot, Top Senate Democrat Says",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFlVYUozRzgtOG56ajlDbE1Tc094WGdTQXQtX2xYLV9DSXhERzVGeklpQkVnRzVsc1ZFTUFUUXVXTDhPbDBVVkJGNlIxcVZpRmNQSlg0YUhtS1B3QlhZZEN3LWpBeDhycDhOVHJiZTNqQWJlNGlLcFJkWlpsMXlSajlGNEpnSnRXd2ZGejNTMnlXZ3dJYzg1WERmblI0X0FFbEpiWmEtSDl4LXFuU3p6R2ZYWXh6aTM4aGs5SDVCV0s2YWN1M1Z2NGEwMEVNZTNveUI0QS1DQk1TVGhy?oc=5",
-   "published": "2026-12-21T21:24:48+00:00",
-   "tags": [
-    "North Carolina"
-   ]
-  },
-  {
-   "title": "Louisville hemp businesses cut jobs, close stores as federal ban takes effect",
-   "source": "WDRB",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUt0cWMwZHhsUml2QkJ2NWo4ZlZFaDNwcXJ5SFNLYVVSaXc3VDQ0dlgtTEhaVTBwdGVaYW1EWXNwVEJHaEFlWXBrWjhiMExYR1d2N21rdVJhZElzMTBmVHk1Z09lZVlhSTVtWHlGN2VvTVFWd3BzUzFZcm9zRE5jb1Nsb19zdThWSzE1MlhYVkV3UG0yU3R1LXQyNk1KN2RiSGdPZEFrcmRXWWpkTDBV0gHDAUFVX3lxTE1wdE45NGpwQzJoWkE3c2s5SDNyMUtJSkt5cldLdXVnYUM1Y1p6X0lzRnFaMlJGTmVGTWMySFpvVjdJcUVkZmJmWHQwUVBJM3dlZDFienNuV0lFS0tmV3JzZi1KZ2hCYjEwOGMxTkRCUlh4VE5WWF9OWmJjZm9FcXVFMzY2NHdpbXpSa1hKY1dhTzNtbEktQVBXMVRFTzZoSmMyWkl5TmEwWERwUktHUEdqVDY5TWJaWFZpeHg3S3ZWQXlqVQ?oc=5",
-   "published": "2026-12-21T21:11:00+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Anti-Hemp Texas Lieutenant Governor Who Just Lost Reelection Declares 'Victory' On Federal THC Ban",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXJTU2U3OVNURVV3TDJrM0M5SEtoT2FKcXdKQnpocUR4U0d0X3BNcXFybGNSeUlLOGJMallKSThOUmxRWGMxemhwd0ZURVhKN2ZMbDZudEhQYTFCRjRkVkdzQnN2MnBqdXdjZmNIWkVlbmVtMFhma3JYaUttSl96aHFKTW1EaWJjbmJMODd0SEpmQjU3Z1B0b0xSdzdKdVctY0RtRXVvRUFLbjBPZFlzbW5WOHZtS0l0OEx4SnVWME5zNmEzaGdBQw?oc=5",
-   "published": "2026-12-21T20:51:25+00:00",
-   "tags": [
-    "Federal",
-    "Texas"
-   ]
-  },
-  {
-   "title": "Lt. Gov. Dan Patrick praises federal THC ban, calls for Texas agencies to align rules",
-   "source": "fox34.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2RRLXowTWtuRXc3YkYzQlYzOEpHc2hHRkVtUE5JWk5qMzJtZzdlcFFPVk5yQ2lYclVhUUNLMHZ0U2VoamhEaVZFZjJCVXdaTVZzZkhfSUMxSGNMMThGdXZTU2U5WVh3RE9BZUZaV3A4cVBTcFM0cFREVTNIRjlkSHo5ZXFIakttNFhNa0c3eUVyb1FwQjdqZ1VjQXJjOUJ2cWs2aWF5T0MxVFZUVkE?oc=5",
-   "published": "2026-12-21T20:46:00+00:00",
-   "tags": [
-    "Federal",
-    "Texas"
-   ]
-  },
-  {
-   "title": "More than half of Ohio youth have tried marijuana, prompting ad campaign",
-   "source": "The Columbus Dispatch",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTTRkSFhLVUVkMUEtblBwR215dUVXMDUzcEdIZGF3dmtiXzJickJhMTR4eXJSdGxYYW1majBBLU5odm8waEF5Y1lSa19JQ3ZHNktFMUh0QkxvRUhPU1BlS3dFNHNGMVZYU0F3R1NOQ2dvSFZNSUFGTGp5RUZya3NjSWVYekJjNDAzYy0yOGlGekg3LXBVdWQ0anFoelZrZ0JkbkFiRjNsa0N0UlJwazlDZVQ2Qy1IVzhwODhhNmJKNGtDUEsyOFVDX19RdVBaUU0xVVZFXw?oc=5",
-   "published": "2026-12-21T20:43:00+00:00",
-   "tags": [
-    "Ohio"
-   ]
-  },
-  {
-   "title": "Industry Stakeholders React to Judge’s Schedule I Cannabis Recommendation",
-   "source": "Cannabis Business Times",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVjNNbjFZNXNDWk8tSWdRVUQ3V0syQ2RLbmZCdl8tLUpTcV9wYkNyZDRTZ3JuNXMweVFUQTBlVVJuZWlqWFF5MFdPTWQwbWF6RjJONmJKVnB0RlEzQ3NTUHpzbXAwZGREbTJnWmJ4am5rd0JYSE44ajBsRUd6dk44dFBkWG1kSG9GQy1rQ0VZY29yYU02T0dyeHF1WGxHY2hvYnRINXl4M0d1eTcwVm5xSHNrX2hraWQ4eFBFQzN0MWt0MF9nWDBNWDNiSHlORkJxc2sxalZWTzYzMVRFRG9n?oc=5",
-   "published": "2026-12-21T20:29:54+00:00",
-   "tags": []
-  },
-  {
-   "title": "Will North Carolina voters have the final say on cannabis in 2027?",
-   "source": "NC Newsline",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnhWeVpSZlVCWlRIRjFOSGo4VWdUdHhjbjg3bmJES25pU252ZURYOGhlemotY29kMHJqZE9RdkZqal9QSlBGQ3I2anIwU194cndwakZ6NzBNREtwVjVwZGRXNFo0VWJjYW5GTzI4NHlqUk1vNHFOZHJxU2c3QW9oVUZZMjdtNUo2U0ZKeVNtX2ZSR2xkeEJjUHdmZm90TE5Qdnc?oc=5",
-   "published": "2026-12-21T20:27:14+00:00",
-   "tags": [
-    "North Carolina"
-   ]
-  },
-  {
-   "title": "Lt. Gov. Dan Patrick Claims Victory and Praises Federal THC Ban",
-   "source": "Texas.gov",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzN6UVBhNHBjY0I0NzNMYW5DUFl4a3pnR1hkZFFWNjhTeVllNC1odHVsZ1kxMTR4aTZ0d1NXemM0T0wzMGpKaGUwN1J3dUhJMkdoNTlhZ0ltZDBjQ2FVV0pXeGpGUWtOX2pRWnF3U1RoNTdiSTVJV3FPZjF4ZUdWaE1PcTNQUWZxN04wLXE0akZSc3hOMHBJMHFORmNPZlNtM2Qw?oc=5",
-   "published": "2026-12-21T20:22:16+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Cannabis firms accuse beer giants of trying to block hemp beverage sales",
-   "source": "The Spokesman-Review",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3lEVkFha0RQem9ZQ3hVNUxDMjBmdkl3eTd3QUIxTXpxeDd0SVNSd1htWTdrbEt2QmxQdkJXU08ydzRjUFVPbkc2a0FFejZIdWhsZDQyb29PbjU0YkNXQmE2dmtndFZfNGE0UXYxX0w3Ylh1emgzSzh1dGtIMHdSZXJNclIyVC1sa25GeVlXOFhiT3BYNjBQTzFUNlBRUQ?oc=5",
-   "published": "2026-12-21T20:13:00+00:00",
-   "tags": []
-  },
-  {
-   "title": "Cannabis conspiracy case halted",
-   "source": "Royal Gazette | Bermuda",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFR4T2NvZE1vcE5qZzJTSzZ0a3l0Xzlkanh5QU9DYUtxZzMwclRFZElQNUI2a2xzVnM1bHZLQlRZSTg5ZkVWV3NpekJSVlQySlBibmc5alFfMWdyLWl1R3B2VkM4dDU0aWhGNDR6YlBxLWdHdGV1WURjVGxvRnZ0TTFqODVJbXlHUFBMN3FneFdHZW8?oc=5",
-   "published": "2026-12-21T20:01:38+00:00",
-   "tags": []
-  },
-  {
-   "title": "New Michigan House And Senate Leaders Are Open To Rolling Back Marijuana Tax Increase",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWXdnaXFtR0p4QjZ5dXUwbW5VTTYyTjFNUjRsendJajZFZVk5X21JV2l0MzFXZEtMMHFpOU5TVVJ5cnV2WlhRLTAzczZyY2xYOV83dkZ3S3Mwb3hhR1QxZXhwSGw0TFZSSHJlVVMxX1dZWkFjTTNnTl9KdFJqa09tR1dDREJaWVAtX3dEMXZXZWotMWxkUFRpaEJaZm0zU2diTWs1b1d6SkNSMWR0Ymt4cDh5cGJoQWZKWWc?oc=5",
-   "published": "2026-12-21T19:51:14+00:00",
-   "tags": [
-    "Michigan"
-   ]
-  },
-  {
-   "title": "Vermont Recreational Marijuana Sales Increase Year-Over-Year for 37th Consecutive Month",
-   "source": "The Marijuana Herald",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUp1YTVzeUdGT0pVSFI1eEUwWHRMaWJ4cmF3Q3RIejNjckhERFU5UjVXWjJRUVlKX1ZIenFkMUd6NXVkcWRlenN5UDhwM0NYd3RGRkU4ZmozSFZDN00zdmFjTHpoTXNNRUJPQ0t2QWtRVkwxSVpheDA3RDEzZVctRTYxWl81LWQwVi1DdjJfM0JYV1pldmpzb2J3d1gxZW1BOV8xaU5sSExTUWFIU1VoOUVoYXV4dlUxNFBtc0pROFdyRHhVNHc?oc=5",
-   "published": "2026-12-21T19:35:14+00:00",
-   "tags": [
-    "Vermont"
-   ]
-  },
-  {
-   "title": "Cannabis Co. Trulieve Seeks $18M Tax Refund",
-   "source": "Law360",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXBMbHFlOVRQT2IxbU5WaVRkbEV0NU9LUERLODBOMm1PSTdacmRlM1k3bmZHbVp2ZWpyeEZvYVVwMl94MFdDay1lSVhXdW1iZ3ItRktVUWV3OGZWRlhZOUtSeXgzZmZUWmxYdFYtU1pmakNITHBRUFFuRGhVTE5WSFVFM1lmX1N2a3BFQU1Sa1oyT2Y20gFWQVVfeXFMTkVzMVNpaDdYd29OT2RvQkw3d0V4aWhiZEdsLVBhR1JnMzlWbXdJeml1QkFrSUJCV0lMcmpPSVdqMzFfb2QwX1BZQnNrdUt6RFJIUk9vTVE?oc=5",
-   "published": "2026-12-21T18:51:46+00:00",
-   "tags": []
-  },
-  {
-   "title": "Utepils Brewing is the latest Twin Cities brewery to cut staff due to federal hemp ban",
-   "source": "Bring Me The News",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1A5UWJJbGxFN2lZVVFpZk55d2owNm45ZFZQYmdKV2pZMDJKN19YQ3M1M1Zfb1RpdkJqT3lqQTRVRno2a3h0M01xaXNyMWZlOEtONWR5VDJ6akhGNG9scG4zc2RoZVNzSWRfTG1jZ0RNLTlpTExDZEk2VWZSeHIxMEV3aW5iSFd2TC1XbEEwdURPSGRjVjRvLV82MDJNc1RoUkFmaXJCNlQwdmo1NlE1UHB1b0R6Um9Ld3M1cldDaHNGMUJxenEtRFBMb3Zwdw?oc=5",
-   "published": "2026-12-21T18:39:52+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "New federal hemp THC ban results in closure of many retail hemp businesses in Florida",
-   "source": "WGCU",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa2lhUlgtX3g0VEdaRm01TW1IYlNTQTcydEhyb0JBQ0RGcktsbmIzZm82TlNBWjhBOVBVbmE3TC12RGtZR3RxQ3N0a2FESmk5Z1hlbjdGVk0teFFNTVc5b0xCX01kOTBqMnlZbWxQenlRTml3SGF0Z21EWUZtM25qLWszOGwzdDBQSXl2WVMxVXpjUzgwQjhKbndSc18tTV9kTjdYZjlPTDM2VmVPb0FKWGNtREZEYWlPTmstS2VxSzhlZWE3NDRkTmkxOFBDRzBYZEhQOTE4cE8?oc=5",
-   "published": "2026-12-21T18:18:00+00:00",
-   "tags": [
-    "Federal",
-    "Florida"
-   ]
-  },
-  {
-   "title": "Enforcement of Hemp Ban in Limbo",
-   "source": "Hometown News Now",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tVnN5dC1YWXFFcmVocC1mMW5mMUx0cFFXcmNyZHRJNk9pSEY2Qy1nMGJxOGxrM0hxb0NCNC1Ca2RKdWtaY1VRNklrR3FnMkRFM0lDVXY3SzA?oc=5",
-   "published": "2026-12-21T18:07:08+00:00",
-   "tags": []
-  },
-  {
-   "title": "Education funding, property taxes and marijuana legalization all matters weighed in on by incoming 76th District Representative Russel Stukey on KVOE’s legislative preview series Monday",
-   "source": "KVOE",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zSFRDZGh6TkVzNU54SmMyYmhfUy16b2RoZjNwcV83YThwZ3g5eVVPYU5WUXpZd0c0UGNwb1pPVzRGVTBCcU90Q01VTQ?oc=5",
-   "published": "2026-12-21T18:05:47+00:00",
-   "tags": []
-  },
-  {
-   "title": "Not So Fast: DEA Judge Recommends Against Broader Marijuana Rescheduling, Now Watch the Statehouses",
-   "source": "The National Law Review",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDNpWm96MGprOWVnamV0RjczQ1lOX1licHJHMXNXdE9pV3RnbTB1NG8zd2hBQzR5bWxZd0tkeGxuRkNTQ0tTaVo3eklOT3RrMTZLYURmWEFaRWlUbmJhVFhlQnlLUi1ULWVxZDRYVGNDWmIzMk1sVnYwaF8wNjF5d1U5aGpHUjZncUVBX09IRDRCcC1jYjRQSjJUUENvSlB5djVXT0ltekNXUWZ4M0l4MTdzTHDSAboBQVVfeXFMTy1rd0htc0JuaTdUajBoUXNqWWtJZTFYWFI1TTA5YjNLNk54MlcxYndrbHhhWS1wSDVoOWVEdk40ZUJFWXpNVVNNREUzYVRQbFVUakl3TmJ2aTBrSWdBNjJvODNURmczaXh6WFRvR3Y4bkt0RG9nTE1ueWdmR1pEdFc5cFJ3eEVNR2Y5V1NXX0xPemtrdmlHLS1ZVjR3cWg2SmxKYkpUYmNWNGxWdXpOTElQbTVTdndSR2F3?oc=5",
-   "published": "2026-12-21T17:34:29+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Industrial hemp: Parliament scraps double notice to the BLE",
-   "source": "Hanf Magazin",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNndjMV93alplTFRsUHZpby1SZjZhbUFnUEJCTm9pS0FEUF9kVl9DUEE0MU5ydV85TnFqWTU4bjR5OS1fQ2NoUE5PZnBrX3FZTXVSZGd0VllxRVktSVpJSE91MC1NRWszckcyQjJtc0g0Z3Mxcy01Mkhla0x3QUpWNV95Ykl3M2gwbmFoVXlPV3dVVlM2SnoyVTVreDhMQnNSVk5BaXQtOHlOS3RydEQ3Y0g0YkpKWno3dTc4Yw?oc=5",
-   "published": "2026-12-21T17:30:14+00:00",
-   "tags": []
-  },
-  {
-   "title": "Florida Activists File Another Marijuana Legalization Ballot Initiative, With A Higher Possession Limit And Fewer Restrictions Than Earlier Versions",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOFhyTEE5VDc1MzNHRWJHQkh1Nmg1R21ILWdiZ2lGM05CNHlOM0VhOWVQazB6V1Zuenp6eDRoQ0pHU3F1Rkhxc0puOHVvY1J5RGtnX0JVX2xlTkUyVjhvRnJNM0tmeFV1UU9sQ1JiV1pEbGpKTEQzUS1XYmN1T0Z3YkhaLUFnT09zU0Izdk5admxDemxHN29xUXU1S21VdE5oT051a0VVbjc4SnVFbXFvaFpjYUZ2OFlJTWQ3MzJnQ1dlNEdiZS1kSlN3TFF1RUlrekRQc0MxVUdpTklNQVFfbnN2YWw5N3I5ZlZUN2FkUi1hZm1Kam9GcUZRU2c5aktBSHg4UGhQWnkyY3Zo?oc=5",
-   "published": "2026-12-21T17:26:14+00:00",
-   "tags": [
-    "Florida"
-   ]
-  },
-  {
-   "title": "New York comptroller says cannabis tax distribution law may need legislative fix",
-   "source": "MMJDaily",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0NucXZMRjR5anZmeDZmcFYxaWZEbGVYM0dUQUNXY3IyWXhGY2M2WTN1T1plRjgtcVZyM2dUTGlrRjR1eVVkcXZkS0RpQllacXhiWlg3U1lmeTU0a3ZWNVRxdF9VTndmSkJ6QTJfUmFQR3M0LXVNTjNGcmNJVnIyWDh4U0t0OWdORldHZWRGcHZENDFGVmhPbTBOSFYwb1hNV0V4ZGIwSkZqS2dZSnhkV0d3RkRBcnVKM0Z2c2htVQ?oc=5",
-   "published": "2026-12-21T17:18:45+00:00",
-   "tags": [
-    "New York"
-   ]
-  },
-  {
-   "title": "Furloughs, layoffs in Minnesota result from federal THC drink ban",
-   "source": "Star Tribune",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlU5ZGR2T1plMU11T0xCNVB3bWNTVWpDdVhpOXhVZG1FNm1jNG9CbFZHWUxJaU8tMUVIa25EZTg1OXppdVFQMkpYVWtMUjl5N1R4RlVIdHRONUVBSGZNNks3Sl9RalJTdTl2NURXRjlNLUNUajJ1U3NtOUR2STY2X3JDeDRTelY2NXUzUnhhUnRPNlVHRVVjaDJxVQ?oc=5",
-   "published": "2026-12-21T17:18:00+00:00",
-   "tags": [
-    "Federal",
-    "Minnesota"
-   ]
-  },
-  {
-   "title": "DEA Judge Uses Catch-22 in Recommendation to Keep State-Legal Cannabis in Schedule I",
-   "source": "Ganjapreneur",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ19keGJiNWdFYmY1eXg4dE5VbXBkQTJPaUJJYm5XdENvVmVfRXJuWi1oLW9BLTZYbjU4OHl2UXFqa010YlZTOUZCYlNJa2pGQUZkN2J6Z2hPS1NCMF9SYkhvRjNDUnBuOHlmVDNiS05xNGtMYlFBTWdyNjdUSFdnNUFJV29va3NIY2hPSWJyRmVVR1JERkEwWlFlZjdYUXFXVGN4SHBmcGptclE?oc=5",
-   "published": "2026-12-21T16:26:41+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Legal Weed: Societal Costs and a Revenue Mirage",
-   "source": "- ITR Foundation",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KLXNzN0RGLVB4a2l0ZVFWclZHc0VhQmt6OU1YU0tIQm4yazJaV3NaYnlXaDN4b0RqemMxbDVUdU1YQ3B1bklQc3NxWXRLLTVBd1ZtVFFydEE4NGVPS3d5R3lsenNSU2VXMXZXWkNEQzVXWkF6dS1qZkc0TmdTUQ?oc=5",
-   "published": "2026-12-21T16:03:10+00:00",
-   "tags": []
-  },
-  {
-   "title": "A drug warehouse containing cannabis worth over 2 million hryvnias was uncovered in Kyiv",
-   "source": "UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEROeWotM1ZiNEh3bzI5VVlkWFJtTVBESGRPcFZ3NEVTcmYzZ3JIc0NPdXBtc0xkR0hLbUoySEtXZVRzaDBzOURfSmlIX3I2WlRFT2NScUV6U2pXTFNZb0Q4ZWdEWmJCbWsxekZ1QnNicFIwZ3psTGNkSE90LVQzREcza1k3NThJdkhDamNkWnBTNUk?oc=5",
-   "published": "2026-12-21T15:45:39+00:00",
-   "tags": []
-  },
-  {
-   "title": "Minnesota's Next U.S. Senator Voted To Legalize Marijuana And Sponsored A Psychedelics Task Force Bill As A State Lawmaker",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbVRETWFDa3g5MEIzdGxGcXhfRnZLdDJkV0pNdnFUMG5XRFpzQXNBdkVjeE4xdV9IaU0tV2hhYXZ2c2I5bG5FeW9wVFRDUVYyZVViTkRwX1NLOG5RX25rRHIzOXRmYVJ1NlB2ZUZVVTJBMVZVRXJkQ0VBazI1WGd5cFdJYnl2MUxaRkR3aTRDZXdBRDVVOGhEWWVaM1VCOE9GMFVXNkdWdnFqMDZvTlA3QTNrSEU2Z2dHdjlfdGZVRmFuQXdRSHM5YWVyTDUtalRnZVlBVVZvNzR6VGNFN1RySzJkU2tIRDFj?oc=5",
-   "published": "2026-12-21T15:41:14+00:00",
-   "tags": [
-    "Minnesota"
-   ]
-  },
-  {
-   "title": "Michigan weed tax: Will lawmakers fix it in 2027?",
-   "source": "The Gander",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56ckVzQXJ2eXU0UjlpQXFPVXhkZkQ3cnBuMVJJbnhGSWxqcE9TMVdsN0ZFaGlZMzBDYXpya1ZLSzhEV3RfOW51TjJ6Tl9tMXdMVXhQa2xRMVNwVjdQUXljQTF0OXVPZGFuRW9QSmxSdGxzQQ?oc=5",
-   "published": "2026-12-21T15:31:22+00:00",
-   "tags": [
-    "Michigan"
-   ]
-  },
-  {
-   "title": "Legislation supporting cannabis businesses, consumers and employees becomes law",
-   "source": "ROI-NJ",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDZ5cVRvRGo3SEE2V2NUWDN5TmVLLVdiY0xiaUU0cGpfZmpqeG81ZkRhNW9SVkZRWkZEN3gwb2N5dTVwN3FBZElocFNtVkZfbndLS2U0YWR2STFhLUthSlkxNVNRZkRROTlNcnVPR1dkeWw4OEx3OEJoSlBBeEdvb01kU2NlTks1YzNGZFE3RTl1dmFJZ3RCSm1jbXBqM3hnYlRpVUNuVXExcnFOcW9wdjVxVkxRTVkzTnVIN3JRTWxtQmdtZlpNYw?oc=5",
-   "published": "2026-12-21T15:24:18+00:00",
-   "tags": []
-  },
-  {
-   "title": "DEA Judge recommends non-medical marijuana remain Schedule I",
-   "source": "MMJDaily",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalJrS2VadVc2eXAyTFhkSEdDMHFvZW01SGRjVUEwc0pfcHVzSmp4T09CY0xUakJuYVFMaEd1bDZ6UnE0NUo1X3dnNUNGVGtiVENLTUZqazhVYlFELTJWZzVveDhHNUZIOVJQcktZNnJIVEwwcmo4R1A4d2lNXzZCNlBVam56VzlMS290VU1zUVBFSHU1eklMeEI1NUZISFdfajdmMA?oc=5",
-   "published": "2026-12-21T15:13:45+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Marijuana Rescheduling: Another Schedule III Order Will Mean Nothing If We Lose in Court",
-   "source": "Harris Sliwoski",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVpjRnhVMUVEMTUxek9mT1h3SWFLcFZxeUZBcnhUYnduUnphaWRlSzM5TnV1SzFuNEowa3k2MlBhTUV6RXAzWEY0RjZyNjBucUd2UFJLbDhpNFpFeHNOSXBKb1RPVjB1WllZLXpyLWllekNPdl9pVkxwdURsaFdCbjVqdTRlMFViOW03SGRBRDJLUkRIYXFpNzNkdGEzSWpNMGRsc016azN3bnBpTHE0RVZEaXJXendoMEJ0d0NHU05BQ1NhcmtoSQ?oc=5",
-   "published": "2026-12-21T15:00:05+00:00",
-   "tags": [
-    "Federal"
-   ]
-  },
-  {
-   "title": "Minnesota Governor-Elect Klobuchar’s Pick to Replace Her in U.S. Senate Is a Physician Who Voted to Legalize Recreational Marijuana",
-   "source": "The Marijuana Herald",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MQ3F0MzVxXzI3VlNmaVJNRVFPMEppVWFhTV9sZkRHZWZoUFNMZGZKSFdCUFVQQ2tTY1VCQkE0Ukt4SnZHanlELXFSQVkxZWh2bHRDRTdhZ292bUV0ZXNPU3NLbDVqVGRNdW01WjIzc0lMMDYy?oc=5",
-   "published": "2026-12-21T14:57:23+00:00",
-   "tags": [
-    "Federal",
-    "Minnesota"
-   ]
-  },
-  {
-   "title": "Virginia to legalize marijuana in 2027; when can you buy legal weed?",
-   "source": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTRuZWRTd1A4Wlp1REIzQUp2Z2c0YzR1bU5BZkM1dDlsa1B0LUZXR01qNkNMUHVMWFpzVXVLdHlnS2VLU0NhQS1iX2xhOEx4OHVlY2d1bDBqcUV5UTBLZ2FBSHlFUUhDUmVVa1lZa3U1SC1iV1pZQ1VhSVlqVFJwRWdfdjdsRW01SnBNZFY1VjhyZXE0WG5YZEtEZUhtZzc1ZTcyLUtmdE1Ubkkxd2doQ0JKMGZnOTNTM0N2ZWpQNFQ0QkdUSXVQdUgzbzU?oc=5",
-   "published": "2026-12-21T14:51:52+00:00",
-   "tags": [
-    "Virginia"
-   ]
-  },
-  {
-   "title": "Guam Grants Conditional Approval to First Recreational Marijuana Store",
-   "source": "The Marijuana Herald",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXZWb01XTFhUYUVDUzdJYVlDWlJIRmFGaWo5aGlfSDYtLVpxcVpRSGZ3Ni1zTXhPR2FNRXFtR25fckZzcExScktZU0EtcnRPcm5sZlcyVDlUdnk3MURXb0RQck9qT0pIRnl5Q1NDNDZ5bnJ5Qjc0OXJVSk5vb2kwaUFoa0xaTVpYTGhWMWhDOGwtby1jWnMwWE5HbmJXNURDSkQ0LU1POTRKR0JrX19J?oc=5",
-   "published": "2026-12-21T14:48:07+00:00",
-   "tags": []
-  },
-  {
-   "title": "Federal ban on hemp-derived THC hits Wyoming businesses already beleaguered by restrictions",
-   "source": "KOTA Territory News",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZFhDREZlT21HSkZWR1pPdm0xQXpJdlB3VHlWZnhxQmhVbGhKdS14TkJVQ3JjaE1WRFZoMng0NWN3b3Q0ZE5PejFPNUM2Uzl4bDdhY1oxYklaVGttc3o1MGNtbUFybHV0S2c2MFhzengydkNNUFFuY0hCLWU4cE5BWGl0V01EMUxlcXB4VEZBNlFzUENQXzZ1VHBGRnhzdGw3bEhTWEFUY0l0RlVPMVI4R2RkTHhwcFJ6YllzRnhfd0XSAdQBQVVfeXFMTTZTUWJfcEQ0eVpuNlN0dFppVVlBcUhfRXBGTXJLRG4zNUR6cjFuNjNVSlA2bTNKSDBOUE1xYjVsa1NiRTFOaE9OZUF2ZXVGYjRZa0p4dUdlbVZGWVdwYlhnVHFqVkN2Y1FnMFU0Q2t3LXNfZ2Y3d3c0dm9nTXBlclF3OUpNWUkxNlhYNmNyQmhhaUx6SVptOVhKbEVhc0wtU3ZNRFV0bkU0S0VzM3JIM1BaQVdYa2J2VmJpemZJdzlYN0txaVo1ZjVuT1dPUDNpcmxCYUo?oc=5",
-   "published": "2026-12-21T14:30:00+00:00",
-   "tags": [
-    "Federal",
-    "Wyoming"
-   ]
-  },
-  {
-   "title": "Visiting Times Square as an adult 21+: what to know about New York’s cannabis rules",
-   "source": "The Marijuana Herald",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNlVNTm5HUXA5X1VnWklDRUZZeU5BNHZYQVZjRzdoYUtZdmRPd01BS1dBdWs3LWh2cEdhMnkyZW1YYVYxTTlVOEQ2aU1wdW14T3RFZkhlVTdkMFlKTFA4WlEtNjVSSXljbUE1RVd0VWhmOXVmNEdJZ2hOWmVDWGNsek1ZVWJhWTBWOEZZNjVPNkF1bkY1UC03UldDcVhYbzM5ajFXNjE1UVQ4Y29TbVMzd1FrVHJjdndHMWdqYg?oc=5",
-   "published": "2026-12-21T14:20:48+00:00",
-   "tags": [
-    "New York"
-   ]
-  },
-  {
-   "title": "Marijuana Rescheduling Is Now In The Hands Of A DEA Chief Who Said His Stance On Cannabis Is 'Just Say No'",
-   "source": "Marijuana Moment",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNzRXRUVSSGliVWF2bGhNMmswNWRPLXYta0NlbXcxLWpwMEJCTkdoV3U4RjV1eXVJSEhGMi12REZ6dUpuYnQ2bk5Id3Y2ejZIUVJLeUtRT3JVRUFSdTk2RE16bk5PS09kYmoyd3lDclhmLWNESFk1YjdvWndhQU9wMGZxY3lMS2RhN0Y3SGFaZ1Q5SWlTSXVpOUhVdC1rZV9IU3ZPeElYVWUtdEdsaXlTR0FoeXotZzI3OURYQkdQMUpYOS1jUnYwNE5iOVJBU2E3Y0Fr?oc=5",
-   "published": "2026-12-21T14:16:10+00:00",
-   "tags": [
-    "Federal"
    ]
   }
  ]
